@@ -1,0 +1,9 @@
+[project]
+name = "autogen-sandbox"
+version = "0.1.0"
+description = "AutoGen Sandbox"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "autogenstudio>=0.4.2.2",
+]
